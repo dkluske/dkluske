@@ -12,6 +12,12 @@ In my free time I work on my own little projects, but I also love to hike and pl
 dekay is a multiplatform all-day fitness app for android and ios to keep track of some key health values as well as some charts for evaluation and meal and habit tracking.
 [dekay](https://github.com/dkluske/dekay)
 
+#### color-palette-builder
+color-palette-builder is a small but handy web application in react to easily build you own color palettes with up to 10 colors.
+[color-palette-builder](https://github.com/dkluske/color-palette-builder)
+
+[Live Demo](https://dkluske.github.io/color-palette-builder)
+
 #### HealthKMP
 HealthKMP is a forked wrapper for the Apple HealthKit and Google Fit API.
 [HealthKMP](https://github.com/dkluske/healthkmp)
