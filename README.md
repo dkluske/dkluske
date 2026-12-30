@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-My name is Dominik, I am 26 years old from eastern germany.
+My name is Dominik, I am 26 years old from east germany.
 I am currently working as a professional software developer in the point of sale area.
 
 My main focus is the backend development but i also enjoy building innovative UIs and love the integration of APIs.
